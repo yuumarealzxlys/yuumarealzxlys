@@ -1,157 +1,200 @@
+<!--
+  Yuuma Hanazawa — GitHub profile
+  Assets live in ./assets (header, dividers, project shots, Milin art).
+-->
+
 <div align="center">
 
-# Yuuma Hanazawa
+<img src="./assets/header.svg" width="100%" alt="Yuuma Hanazawa — audio, bots, systems" />
 
-**Founder @ Alisium Studio** · building **Futureboard** + **Milin**
-
-ทำระบบเสียง · บอท · เว็บที่รันอยู่จริง
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-port--jet--ten.vercel.app-111111?style=for-the-badge&labelColor=0a0a0a)](https://port-jet-ten.vercel.app)
-[![Futureboard](https://img.shields.io/badge/Futureboard-futureboard.studio-f97316?style=for-the-badge&labelColor=0a0a0a)](https://futureboard.studio)
-[![Milin](https://img.shields.io/badge/Milin-milinbot.work-5865F2?style=for-the-badge&labelColor=0a0a0a)](https://milinbot.work)
+<a href="https://github.com/yuumarealzxlys">
+  <img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=500&size=20&duration=3600&pause=1100&color=FDBA74&center=true&vCenter=true&width=640&lines=Native+audio.+Discord+systems.+Rust+backends.;Building+Futureboard+Studio;Rewriting+Milin+in+Rust+(MilinRS);Lavalink+%C2%B7+DSP+%C2%B7+PostgreSQL" alt="typing" />
+</a>
 
 <br/>
 
-<img src="https://lanyard.cnrad.dev/api/1286107925638676501?theme=dark&borderRadius=12px&idleMessage=building%20something%20loud" alt="Discord presence" width="420" />
+<img src="https://img.shields.io/badge/studio-Alisium-6366f1?style=flat-square&labelColor=0c0a09" alt="studio" />
+<img src="https://img.shields.io/badge/focus-Futureboard+%7C+MilinRS-f97316?style=flat-square&labelColor=0c0a09" alt="focus" />
+<img src="https://img.shields.io/badge/based-LA%2C+Thailand-a78bfa?style=flat-square&labelColor=0c0a09" alt="based" />
+<img src="https://komarev.com/ghpvc/?username=yuumarealzxlys&label=visitors&color=f97316&style=flat-square" alt="visitors" />
+
+<br/><br/>
+
+<img src="https://lanyard.cnrad.dev/api/1286107925638676501?theme=dark&borderRadius=14px&idleMessage=in%20the%20studio" alt="Discord presence" width="420" />
 
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" />
 
-## Focus
+### Signal Log
 
-| | |
-| :--- | :--- |
-| **Audio / DAW** | Futureboard Studio (Rust + GPUI), EQUZX, DSP cores |
-| **Discord** | Milin (music, economy, protection), Lavalink clients |
-| **Systems** | PostgreSQL-facing engines, Go/Rust backends, Linux |
+```yaml
+name:       Yuuma Hanazawa
+studio:     Alisium Studio
+building:   Futureboard Studio · MilinRS
+stack:      Rust · TypeScript · Go · PostgreSQL · Redis
+currently:  shipping a native DAW and rewriting the Discord bot in Rust
+```
 
-`TypeScript` · `Rust` · `Go` · `Python` · `Bun` · `Astro` · `PostgreSQL` · `Redis`
+> *ทำระบบเสียง บอท และเว็บที่รันอยู่จริง*
+> *ตอนนี้โฟกัส Futureboard กับ MilinRS*
 
----
+<img src="./assets/nowplaying.svg" width="100%" alt="Now playing" />
 
-## Highlighted work
+<img src="./assets/divider.svg" width="100%" />
+
+### Featured frames
+
+<div align="center">
+
+<img src="./assets/futureboard-banner.png" width="100%" alt="Futureboard Studio banner" />
+
+<br/>
+
+<a href="https://futureboard.studio">
+  <img src="./assets/futureboard-workspace.png" width="48%" alt="Futureboard workspace" />
+</a>
+<a href="https://futureboard.studio">
+  <img src="./assets/futureboard-mixer.png" width="48%" alt="Futureboard mixer" />
+</a>
+
+<sub>Futureboard Studio · native DAW on Rust + GPUI · [site](https://futureboard.studio) · [repo](https://github.com/futureboard/futureboard-studio)</sub>
+
+</div>
+
+<img src="./assets/divider.svg" width="100%" />
+
+### MilinRS
+
+<div align="center">
+
+<img src="./assets/milin.png" height="280" alt="Milin" />
+&nbsp;&nbsp;
+<img src="./assets/milin-rs-art.png" height="280" alt="MilinRS art" />
+
+<br/><br/>
+
+**MilinRS** คือเวอร์ชัน Rust ของบอท Milin  
+เพลงผ่าน Lavalink · เศรษฐกิจ · ป้องกันกิลด์ · แดชบอร์ด · PostgreSQL + Redis
+
+[![MilinRS](https://img.shields.io/badge/MilinRS-Alisium--MilinV2-a78bfa?style=for-the-badge&labelColor=0c0a09&logo=rust&logoColor=white)](https://github.com/Alisium-Studio/Alisium-MilinV2)
+[![milinbot.work](https://img.shields.io/badge/Live-milinbot.work-5865F2?style=for-the-badge&labelColor=0c0a09&logo=discord&logoColor=white)](https://milinbot.work)
+
+<sub>Reference production bot still lives in [Alisium-Milin](https://github.com/Alisium-Studio/Alisium-Milin) (TypeScript). MilinRS is the Rust rewrite.</sub>
+
+</div>
+
+<img src="./assets/divider.svg" width="100%" />
+
+### Project rack
+
+<img src="./assets/rack.svg" width="100%" alt="Project rack" />
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### Futureboard Studio
-Native DAW in Rust on GPUI. Track layout, mix, VST3 / CLAP / AU hosting.
-
+**Futureboard Studio**  
+Native DAW. Tracks, mix, VST3 / CLAP / AU.  
 [futureboard.studio](https://futureboard.studio) · [GitHub](https://github.com/futureboard/futureboard-studio)
 
-`Rust` `GPUI` `Audio` · Pre-alpha · 150★
-
 </td>
 <td width="50%" valign="top">
 
-### Milin
-Discord bot from Alisium Studio. Lavalink music, chat, Snowflake economy, guild protection.
-
-[milinbot.work](https://milinbot.work) · [GitHub](https://github.com/Alisium-Studio/Alisium-Milin)
-
-`TypeScript` `Seyfert` `Drizzle` `Redis` · v1.3
+**MilinRS**  
+Discord bot rewrite in Rust (Serenity / Poise).  
+[Alisium-MilinV2](https://github.com/Alisium-Studio/Alisium-MilinV2) · [milinbot.work](https://milinbot.work)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### milinbot.work
-Guild console + landing. Music, protection, verify, locales. Same DB as the bot.
-
-[Open](https://milinbot.work) · [Dashboard repo](https://github.com/Alisium-Studio/Milin-Dashboard)
-
-`Astro` `Tailwind` `PostgreSQL` · Live
+**EQUZX**  
+24-band dynamic mid/side EQ. VST3 + CLAP.  
+[Plugin](https://futureboard.studio/plugins/equzx) · [GitHub](https://github.com/futureboard/equzx-vst3)
 
 </td>
 <td width="50%" valign="top">
 
-### EQUZX
-24-band dynamic mid/side EQ. VST3 + CLAP. All Rust, egui UI, real shader meters.
-
-[Plugin page](https://futureboard.studio/plugins/equzx) · [GitHub](https://github.com/futureboard/equzx-vst3)
-
-`Rust` `nih-plug` `egui`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### Straight-RS
-Lavalink v4 / NodeLink client for Rust. Multi-node, resume, filters, queue worker.
-
+**Straight-RS**  
+Lavalink v4 / NodeLink client for Rust.  
 [GitHub](https://github.com/anantix-network/Straight-RS)
 
-`Rust` `Lavalink` `Discord audio`
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**MoodengSQL**  
+PostgreSQL wire-compatible engine in Rust.  
+[Site](https://moodeng-sql-website.vercel.app/) · [GitHub](https://github.com/yuumarealzxlys/MoodengSQL)
 
 </td>
 <td width="50%" valign="top">
 
-### MoodengSQL
-PostgreSQL wire-compatible engine in Rust. WAL, B-tree, transactions.
-
-[Site](https://moodeng-sql-website.vercel.app/) · [GitHub](https://github.com/yuumarealzxlys/MoodengSQL)
-
-`Rust` `PostgreSQL` `Docker`
+**milinbot.work**  
+Guild console + landing for Milin.  
+[Open](https://milinbot.work) · [Dashboard](https://github.com/Alisium-Studio/Milin-Dashboard)
 
 </td>
 </tr>
 </table>
 
 <details>
-<summary><strong>More from the bench</strong></summary>
-
+<summary><b>More on the bench</b></summary>
 <br/>
 
-| Project | What it is |
+| Project | What |
 | :--- | :--- |
-| **LiveBroadcaster** | Streaming / recording studio in Rust (egui + wgpu), MKFF encode, no FFmpeg |
-| **RodhareistOS** | Guitar-processor OS on Solfege microkernel, real-time DSP path |
-| **Sphere** | Retained-mode GUI framework in C++23 (flex layout, D3D11 / GLES) |
-| **HyperionIDE** | Small desktop IDE shell on gpui-se |
-| **Furina** | Lightweight Lavalink music bot (Bun · Seyfert · Shoukaku) |
-| **langkradard_dsp** | Engine-agnostic Rust DSP library split from Futureboard plugins |
-| **fuxx** | Native terminal workspace for parallel agents (Rust + GPUI) |
+| LiveBroadcaster | Streaming / recording studio in Rust (egui + wgpu), MKFF encode |
+| RodhareistOS | Guitar-processor OS on Solfege microkernel |
+| Sphere | Retained-mode GUI framework in C++23 |
+| HyperionIDE | Desktop IDE shell on gpui-se |
+| Furina | Lightweight Lavalink music bot (Bun · Seyfert) |
+| langkradard_dsp | Engine-agnostic Rust DSP from Futureboard plugins |
+| fuxx | Native terminal workspace for parallel agents |
 
 </details>
 
----
+<img src="./assets/divider.svg" width="100%" />
 
-## Stack
+### Instruments
 
-<p align="left">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Bun-000000?style=flat-square&logo=bun&logoColor=white" alt="Bun" />
-  <img src="https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white" alt="Astro" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white" alt="Arch Linux" />
-</p>
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=rust,ts,go,python,nodejs,bun,postgres,redis,docker,linux,git,github&perline=6&theme=dark" alt="tools" />
+</div>
 
----
+<img src="./assets/divider.svg" width="100%" />
 
-## Stats
+### Traces
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=yuumarealzxlys&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub stats" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yuumarealzxlys&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top languages" height="165" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=yuumarealzxlys&show_icons=true&hide_border=true&bg_color=0c0a09&title_color=fdba74&text_color=e7e5e4&icon_color=f97316&ring_color=f97316&custom_title=Studio%20Traces" alt="stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yuumarealzxlys&layout=compact&hide_border=true&bg_color=0c0a09&title_color=fdba74&text_color=e7e5e4&custom_title=Languages" alt="languages" />
+
+<img width="88%" src="https://streak-stats.demolab.com?user=yuumarealzxlys&hide_border=true&background=0c0a09&ring=f97316&fire=fdba74&currStreakNum=ffedd5&sideNums=fdba74&currStreakLabel=fdba74&sideLabels=a8a29e&dates=78716c&stroke=292524" alt="streak" />
 
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" />
 
 <div align="center">
 
-**[Portfolio](https://port-jet-ten.vercel.app)** · **[Discord](https://discord.com/users/1286107925638676501)** · **[Milin status](https://status.milinbot.work/)**
+### Send a signal
 
-`Coding with soul, building with passion.`
+<a href="https://port-jet-ten.vercel.app"><img src="https://img.shields.io/badge/Portfolio-port--jet--ten-292524?style=for-the-badge&labelColor=0c0a09&logoColor=fdba74" /></a>
+<a href="https://discord.com/users/1286107925638676501"><img src="https://img.shields.io/badge/Discord-Yuuma-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=0c0a09" /></a>
+<a href="https://futureboard.studio"><img src="https://img.shields.io/badge/Futureboard-Studio-f97316?style=for-the-badge&labelColor=0c0a09" /></a>
+<a href="https://milinbot.work"><img src="https://img.shields.io/badge/Milin-Live-a78bfa?style=for-the-badge&labelColor=0c0a09" /></a>
+
+<br/><br/>
+
+<img src="./assets/profile.png" height="160" alt="Yuuma" />
+
+<br/><br/>
+
+<img src="./assets/footer.svg" width="100%" alt="keep the signal warm" />
 
 </div>
