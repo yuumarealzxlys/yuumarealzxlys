@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-labelledby="milinMarkTitle">
+  <title id="milinMarkTitle">Milin</title>
+  <rect width="64" height="64" rx="18" fill="#1A1420"/>
+  <g stroke="#F7F0EA" stroke-width="3.2" stroke-linecap="round">
+    <path d="M32 8v48"/>
+    <path d="M8 32h48"/>
+    <path d="M15.5 15.5l33 33"/>
+    <path d="M48.5 15.5l-33 33"/>
+  </g>
+  <g fill="#F7F0EA">
+    <circle cx="32" cy="8" r="2.4"/>
+    <circle cx="32" cy="56" r="2.4"/>
+    <circle cx="8" cy="32" r="2.4"/>
+    <circle cx="56" cy="32" r="2.4"/>
+  </g>
+  <circle cx="32" cy="32" r="7.5" fill="#1A1420" stroke="#E0C48A" stroke-width="2.4"/>
+  <circle cx="32" cy="32" r="2.6" fill="#E0C48A"/>
+  <g fill="#F2879A">
+    <rect x="18" y="27.2" width="28" height="3.4" rx="1.5" transform="rotate(-28 32 29)"/>
+    <rect x="21" y="33.4" width="22" height="3.4" rx="1.5" transform="rotate(-28 32 35)"/>
+  </g>
+</svg>
